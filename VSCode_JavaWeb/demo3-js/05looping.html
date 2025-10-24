@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        /*
+            在网页中打印元素 document.write("") 需要符合 html 语法
+            string 可以使用"+"拼接,"*"多
+            while, for , do-while 语句和 java 基本一致
+            Array 使用 forEach 属性或 of 关键字遍历值,使用 in 关键字遍历下标,
+        */
+       let i = 1
+       while(i<=9){
+        let j = 1
+        while (j<=i) {
+            document.write(j+"*"+i+"="+(j*i)+ "&nbsp;")
+            j++
+        }
+        document.writeln("<hr>")
+        i++
+       }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

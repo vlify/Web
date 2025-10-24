@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    table
+        thead
+        tbody
+        tfoot
+            tr (table row)
+                td (table data)
+                th (table data headline)
+
+    thead tbody tfoot 不写无所谓,浏览器会自动解析为tbody
+    -->
+    <h3 style="text-align: center;">从夯到拉排名</h3>
+    <table border="1px" style="margin: auto; width: 300px;">
+        <thead>
+            <tr>
+                <th>排名</th>
+                <th>项目</th>
+                <th>分数</th>
+                <th>备注</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>夯</td>
+                <td>撸!</td>
+                <td>100</td>
+                <td rowspan="6">个人排名,仅供娱乐</td>
+                <!-- rowspan="x" 往下拓展 x 行-->
+            </tr>
+            <tr>
+                <td>人上人</td>
+                <td>打!</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>NPC</td>
+                <td>睡!</td>
+                <td>80</td>
+            </tr>
+            <tr>
+                <td>总人数</td>
+                <td colspan="2">200</td>
+                <!-- colspan="x" 往右拓展 x 行-->
+            </tr>
+            <tr>
+                <td>平均分</td>
+                <td colspan="2">96</td>
+            </tr>
+            <tr>
+                <td>及格率</td>
+                <td colspan="2">85%</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

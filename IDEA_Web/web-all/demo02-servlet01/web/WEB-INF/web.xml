@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+<!--
+    1 配置Servlet类,起一个别名
+        servlet-class 需要实例化的类
+        servlet-name 关联请求的映射路径
+-->
+    <servlet>
+        <servlet-name>userServlet</servlet-name>
+        <servlet-class>com.demo.servlet.UserServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>userServlet</servlet-name>
+        <url-pattern>/userServlet</url-pattern>
+    </servlet-mapping>
+
+    <!--
+        一个 servlet-name 可以对应多个不同的 url-pattern
+        但一个 url-pattern 只能对应一个 servlet-name
+        一个 servlet 标签可以对应多个 servlet-mapping
+
+        url-pattern 有两种匹配方式: 精确匹配和模糊匹配
+            精确匹配 url和url-pattern一一对应
+            模糊匹配 使用 * 作为通配符
+            /           匹配除jsp文件外的所有文件
+            /*          匹配所有文件
+            /a/*        前缀精确，后缀模糊
+            *.action    后缀精确，前缀模糊
+    -->
+
+<!--    <servlet>-->
+<!--        <servlet-name>servlet1</servlet-name>-->
+<!--        <servlet-class>com.demo.servlet.servlet1</servlet-class>-->
+<!--    </servlet>-->
+<!--    <servlet-mapping>-->
+<!--        <servlet-name>servlet1</servlet-name>-->
+<!--        <url-pattern>/s1</url-pattern>-->
+<!--    </servlet-mapping>-->
+</web-app>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+        window
+            三种弹窗方式
+                Window对象由浏览器自动创建,无需显式创建,且可以直接省略
+                alert
+                prompt
+                confirm
+            定时任务
+                winnow.setTimeout(func , time(ms))
+        history 窗口的访问历史
+            forward 下一页
+            back 上一页
+            go 前往第n页
+        sessionStorage 储存会话级数据(随着浏览器的关闭而清除)
+        localStorage 储存持久数据(不会随着浏览器的关闭而清除)
+
+    -->
+    <script>
+        function fun1() {
+            window.setTimeout(function() {
+                console.log("Hello")
+            },2000) 
+        }
+    </script>
+</head>
+<body>
+    <button onclick="fun1()">两秒后向控制台打印hallo</button>
+     
+    
+</body>
+</html>

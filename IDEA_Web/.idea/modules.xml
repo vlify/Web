@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/IDEA_Web.iml" filepath="$PROJECT_DIR$/IDEA_Web.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo03-ServletConfig/demo03-ServletConfig.iml" filepath="$PROJECT_DIR$/demo03-ServletConfig/demo03-ServletConfig.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo04-forward-redirect/demo04-forward-redirect.iml" filepath="$PROJECT_DIR$/demo04-forward-redirect/demo04-forward-redirect.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo05-cookie-session/demo05-cookie-session.iml" filepath="$PROJECT_DIR$/demo05-cookie-session/demo05-cookie-session.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo06/demo06.iml" filepath="$PROJECT_DIR$/demo06/demo06.iml" />
+      <module fileurl="file://$PROJECT_DIR$/demo07-filter/demo07-filter.iml" filepath="$PROJECT_DIR$/demo07-filter/demo07-filter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/schedule_system/schedule_system.iml" filepath="$PROJECT_DIR$/schedule_system/schedule_system.iml" />
+    </modules>
+  </component>
+</project>

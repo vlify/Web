@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /*
+        元素选择器
+            语法 : 标签名{}
+            选定的标签都会使用大括号内设定的样式
+            但是同功能但是不同名的标签却不会使用
+    */
+/*    input{
+        width: 60px;
+        height: 40;
+        background-color: greenyellow;
+        color: white;
+        font-size: 20px;
+        font-family: '隶书';
+        border: 2px solid green;
+        border-radius: 5px;
+    }
+*/
+    /*
+        id选择器
+            语法 : #id值{}
+            根据标签的id值确定样式的作用元素
+            一般每个标签都有唯一的id属性,同个页面中,id值不应相同
+            但这样需要同时设置元素id和id选择器,成为更麻烦的内嵌式了
+            还不如内嵌式的呢
+    */
+    #btn3{
+        width: 60px;
+        height: 40;
+        background-color: greenyellow;
+        color: white;
+        font-size: 20px;
+        font-family: '隶书';
+        border: 2px solid green;
+        border-radius: 5px;        
+    }
+    /*
+        class选择器 (主要)
+            语法: .class属性值{}
+            根据元素的class属性确定样式的作用元素
+            元素的class元素可以重复,一个元素的class属性可以有多个值(以空格区分)
+    */  
+        .shapeClass{
+            width: 60px;
+            height: 40;
+            border-radius: 5px; 
+        }
+
+        .colorClass{
+            background-color: greenyellow;
+            color: white;
+            border: 2px solid green;         
+        }
+
+        .fontClass{
+            font-size: 20px;
+            font-family: '隶书';           
+        }
+    </style>
+</head>
+<body>
+    <input type="button" value="按钮">
+    <input type="button" class="shapeClass fontClass" value="按钮">
+    <input type="button" class="fontClass colorClass" value="按钮">
+    <button id="btn3">按钮</button>
+
+
+</body>
+</html>

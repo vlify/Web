@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--外部引入-->
+    <link rel="stylesheet" href="css/btn.css">
+    <style>
+        /*内嵌式*/
+        input{
+            width: 60px;
+            height: 40;
+            background-color: greenyellow;
+            color: white;
+            font-size: 20px;
+            font-family: '隶书';
+            border: 2px solid green;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    三种引入方式:
+        行内引入
+            通过元素style属性引入
+            style="样式名:样式值; 样式名:样式值; ...."
+            每次都要自己写,很麻烦,复用度低,维护难
+            html和css代码混用,阅读不友好,且html文件会随着样式增多变大,性能降低
+        内嵌式
+            通过head标签中的style标签引入
+            定义整个标签的公用样式
+            通过选择器确定样式的作用元素
+        外部引入
+            将css样式单独放入.css文件中,需要使用时在head标签中使用link标签引用
+            复用率更好,
+    -->
+    <input type="button" value="按钮"
+    style="
+        width: 60px;
+        height: 40;
+        background-color: greenyellow;
+        color: white;
+        font-size: 20px;
+        font-family: '隶书';
+        border: 2px solid green;
+        border-radius: 5px;
+        "
+    >
+</body>
+</html>

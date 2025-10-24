@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function testFocus(){
+            console.log("焦点已获取")
+        }
+        function testBlur() {
+            console.log("失去焦点")
+        }
+        function testChange() {
+            console.log("内容发生改变")
+        }
+        /*
+            通过增加参数可以捕获更改的内容
+            若元素没有指定value参数,默认返回元素的文本内容,否则返回value
+        */
+        function changeTestOutcome(value) {
+            console.log("内容变更为" + value)
+        }
+        function testSubmit() {
+            //若在此处执行
+            // event.preventDefault()
+            //将会阻止组件的默认行为,在此处为提交行为
+            /*
+                alert()    信息提示框
+                prompt()   信息输入框
+                confirm()  信息确认框
+            */
+           if (!confirm("确定是否需要提交表单")){
+               event.preventDefault()
+           }
+        }
+    </script>
+</head>
+<body>
+    <!--
+        table 事件:
+            onfocus 获得焦点 当鼠标选中时
+            onblur 失去焦点 选中其他元素时
+            onchange 内容在焦点变化前后不一致
+            onsubmit 发生提交事件 (写在form标签内)
+    -->
+    <form action="01import.html" method="get" onsubmit="testSubmit()" onreset="return confirm('是否需要重置?')">
+        用户昵称: <input type="text" name="realName" 
+                        onfocus="testFocus()" onblur="testBlur()" 
+                        onchange="changeTestOutcome(this.value)"> 
+                        <!--this.value表示用户此次更改的内容-->
+        <br>
+        登录账号: <input type="text", name="nickName">
+        <br>
+        籍贯选择:
+            <select name="" id="" onchange="changeTestOutcome(this.value)">
+                <option>北京</option>
+                <option>上海</option>
+                <option>广州</option>
+            </select>
+        <input type="submit" value="登录"> 
+        <input type="reset" value="重置">
+        <br>
+
+    </form>
+    
+</body>
+</html>

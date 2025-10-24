@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+        DOM编程动态绑定事件
+        将元素赋值到js脚本中的变量中,通过修改元素的属性从而绑定事件
+        
+        onload 界面加载完毕事件
+        可以将DOM编程脚本与其绑定,规避脚本执行早于元素加载的问题
+
+    -->
+    <script>
+        /*
+            通过函数封装可以使DOM绑定更灵活
+            window.onload 小小语法糖
+        */
+        window.onload=function() {
+            // 将 id 为 btn1 的元素赋值给btn
+            let btn = document.getElementById("btn1")
+            let div1=document.getElementById("d1")
+            let n=true
+            div1.onclick=function() {
+                div1.style.backgroundColor = n ? "yellow" : "red"
+                n=!n
+            }
+
+            //绑定一个单击事件
+            btn.onclick=function(){
+                alert('按钮被单击了')            
+                //可以触发其他元素的事件函数
+                div1.onclick()
+            }
+
+
+        }
+
+    </script>
+    <style>
+        .div1{
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div id="d1" class="div1">
+    </div>
+
+    <button id="btn1">按钮</button>
+</body>
+</html>
